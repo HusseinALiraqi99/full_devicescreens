@@ -11,10 +11,10 @@ class AddItemPage extends StatelessWidget {
 
     return Scaffold(
       appBar: AppBar(
-        title: const Center(
+        title: Center(
           child: Text(
             'اضافة عنصر',
-            style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
+            style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold, color: Colors.blue[900]),
           ),
         ),
       ),
